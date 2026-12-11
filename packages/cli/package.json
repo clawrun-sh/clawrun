@@ -33,6 +33,7 @@
     "@clawrun/channel": "workspace:*",
     "@clawrun/logger": "workspace:*",
     "@clawrun/provider": "workspace:*",
+    "@clawrun/provider-floo": "workspace:*",
     "@clawrun/provider-vercel": "workspace:*",
     "@clawrun/runtime": "workspace:*",
     "@clawrun/sdk": "workspace:*",

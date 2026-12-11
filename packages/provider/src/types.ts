@@ -1,6 +1,6 @@
 // --- Provider ID ---
 
-export const PROVIDER_IDS = ["vercel"] as const;
+export const PROVIDER_IDS = ["vercel", "floo"] as const;
 export type ProviderId = (typeof PROVIDER_IDS)[number];
 
 // --- Branded ID types ---
