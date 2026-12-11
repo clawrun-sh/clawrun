@@ -1,0 +1,50 @@
+{
+  "name": "@clawrun/provider-floo",
+  "version": "0.1.0",
+  "description": "Floo Sandbox provider for ClawRun",
+  "license": "Apache-2.0",
+  "homepage": "https://clawrun.sh",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/clawrun-sh/clawrun.git",
+    "directory": "packages/provider-floo"
+  },
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./register": {
+      "types": "./dist/register.d.ts",
+      "import": "./dist/register.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "clean": "rm -rf dist",
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "vitest run",
+    "lint": "eslint src",
+    "format:check": "prettier --check src",
+    "format": "prettier --write src"
+  },
+  "dependencies": {
+    "@clawrun/provider": "workspace:*"
+  },
+  "devDependencies": {
+    "@clawrun/tsconfig": "workspace:*",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  },
+  "keywords": [
+    "floo",
+    "sandbox",
+    "provider",
+    "microvm",
+    "clawrun"
+  ]
+}
